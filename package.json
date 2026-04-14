@@ -1,0 +1,13 @@
+{
+  "name": "examp",
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file.env src/index.js",
+    "dev": "node --env-file=.env --watch src/index.js"
+  },
+  "dependencies": {
+    "argon2": "^0.44.0",
+    "fastify": "^5.8.4",
+    "pg": "^8.20.0"
+  }
+}
